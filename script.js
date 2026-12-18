@@ -13,10 +13,9 @@ const translations = {
     navNews: "News",
     navOpportunities: "Opportunities",
     navContact: "Contact",
-    eyebrow: "Coastal Engineering · Climate Adaptation · Resilience",
-    headline: "Engineering Resilient Coasts for a Changing Climate",
-    intro:
-      "The Climate-Resilient Coastal Systems (CReCS) Lab investigates compound coastal hazards and assesses their impacts and risks to help build more resilient coastal communities.",
+    eyebrow: "Jeonbuk National University · Civil Engineering",
+    headline: "Predicting coastal flooding and its impacts",
+    intro: "The CReCS Lab studies how storm surges and heavy rainfall combine to flood coastal cities and estimates the resulting damage to buildings.",
     researchCta: "Explore Our Research",
     joinCta: "Join CReCS",
     advisingHeroCta: "Student Advising",
@@ -32,26 +31,12 @@ const translations = {
       "Our research connects coastal processes, hazard interactions, and societal impacts to support science-based climate adaptation.",
     researchCard1Desc:
       "We simulate typhoons, waves, storm surges, and tides to understand and predict coastal hazards.",
-    researchCard1Tag1: "Typhoons",
-    researchCard1Tag2: "Waves",
-    researchCard1Tag3: "Storm Surge",
-    researchCard1Tag4: "Tides",
     researchCard2Desc:
       "We examine interactions among storm surge, waves, rainfall-runoff, drainage systems, and coastal defenses.",
-    researchCard2Tag1: "Surge–Wave",
-    researchCard2Tag2: "Rainfall–Runoff",
-    researchCard2Tag3: "Drainage",
-    researchCard2Tag4: "Overtopping",
     researchCard3Desc:
       "We combine numerical analysis and hydraulic experiments to investigate complex coastal and urban flows.",
-    researchCard3Tag1: "Numerical Models",
-    researchCard3Tag2: "Hydraulic Experiments",
-    researchCard3Tag3: "Validation",
     researchCard4Desc:
       "We assess socioeconomic impacts and explore pathways for climate adaptation and coastal resilience.",
-    researchCard4Tag1: "Impact Assessment",
-    researchCard4Tag2: "Adaptation",
-    researchCard4Tag3: "Resilience",
     peopleSectionKicker: "Our People",
     peopleSectionTitle: "People shaping resilient coasts",
     peopleSectionIntro:
@@ -66,6 +51,9 @@ const translations = {
     piName: "Junbeom Jo",
     piNameSecondary: "조준범",
     piAffiliation: "Jeonbuk National University · Department of Civil Engineering",
+    piMobileAffiliation: "Jeonbuk National University\nDepartment of Civil Engineering",
+    piMobileSummary: "Junbeom Jo studies how storm surges and rainfall combine to flood coastal cities and how that flooding translates into economic losses.",
+    piCollaboration: "Discuss a collaboration",
     piKeyword1: "Coastal Hazard Modeling",
     piKeyword2: "Compound Flooding",
     piKeyword3: "Storm Surge & Waves",
@@ -101,7 +89,7 @@ const translations = {
     awardAcademicInstitution: "Graduate School of Science and Technology · Kumamoto University",
     awardPosterTitle: "Best Paper Award (Poster Session)",
     awardPosterInstitution: "2018 Academic Conference · Korean Society of Hazard Mitigation",
-    peopleStudentsHeading: "Students",
+    peopleStudentsHeading: "Join the lab",
     studentsDetailTitle: "Growing together at CReCS",
     studentsLabel: "GROWING CReCS",
     studentsTitle: "Future members of CReCS",
@@ -192,9 +180,9 @@ const translations = {
     inquiryStep1Title: "Prepare your materials",
     inquiryStep1Description: "Prepare a CV, academic transcript, and a brief note about your research interests.",
     inquiryStep2Title: "Send an email",
-    inquiryStep2Description: "Introduce yourself, the program or opportunity you are considering, and your preferred start period.",
+    inquiryStep2Description: "Introduce yourself, specify your preferred program or activity and start date, and attach your materials.",
     inquiryStep3Title: "Discuss the research fit",
-    inquiryStep3Description: "Selected applicants will be invited to discuss interests, possible topics, and next steps.",
+    inquiryStep3Description: "We’ll discuss your interests, possible research topics and next steps.",
     admissionsLabel: "Admissions & funding",
     admissionsDescription:
       "Admission follows Jeonbuk National University requirements. Funding opportunities may be available depending on the position and project, and details will be discussed individually.",
@@ -237,8 +225,7 @@ const translations = {
     viewOpportunitiesCta: "View Opportunities",
     advisingLabel: "For current students",
     advisingTitle: "Student advising",
-    advisingDescription:
-      "Student advising is available by appointment.\nChoose an available time and briefly describe your consultation topic.\nBooking requests are confirmed after review.",
+    advisingDescription: "Advising sessions last 25 minutes.\nChoose in-person or remote advising and briefly describe your topic.\nWe’ll review your request and confirm your appointment.",
     advisingStatus: "Online booking available",
     advisingEmailCta: "Book an advising appointment",
     visitLabel: "Before your visit",
@@ -264,10 +251,9 @@ const translations = {
     navNews: "소식",
     navOpportunities: "지원 안내",
     navContact: "연락처",
-    eyebrow: "해안공학 · 기후적응 · 회복력",
-    headline: "변화하는 기후에 대응하는 회복력 있는 해안 설계",
-    intro:
-      "CReCS 연구실은 태풍·파랑·폭풍해일에서 도시침수에 이르는\n복합 연안재해를 연구하고, 기후회복력 있는 연안시스템을 위한\n과학과 공학을 발전시킵니다.",
+    eyebrow: "전북대학교 토목공학과",
+    headline: "해안도시의 침수와\n피해를 예측합니다",
+    intro: "CReCS 연구실은 폭풍해일과 집중호우가 겹칠 때 어디까지 물이 차고, 건물 피해가 얼마나 커지는지 분석합니다.",
     researchCta: "연구 분야 보기",
     joinCta: "연구실 지원 안내",
     advisingHeroCta: "학생 상담 안내",
@@ -283,26 +269,12 @@ const translations = {
       "연안의 물리 과정과 재해 간 상호작용, 사회경제적 영향을 연결해 과학적 기후적응의 기반을 만듭니다.",
     researchCard1Desc:
       "태풍과 파랑, 폭풍해일, 조석을 수치모형으로 재현해 연안의 파고와 수위를 예측합니다.",
-    researchCard1Tag1: "태풍",
-    researchCard1Tag2: "파랑",
-    researchCard1Tag3: "폭풍해일",
-    researchCard1Tag4: "조석",
     researchCard2Desc:
       "폭풍해일, 파랑, 강우-유출, 하수관망, 해안방어시설이 상호작용하며 발생하는 복합침수를 연구합니다.",
-    researchCard2Tag1: "해일–파랑",
-    researchCard2Tag2: "강우–유출",
-    researchCard2Tag3: "하수관망",
-    researchCard2Tag4: "월파",
     researchCard3Desc:
       "해안과 도시의 물 흐름을 수치모형으로 재현하고, 수리실험으로 계산 결과를 검증합니다.",
-    researchCard3Tag1: "수치모형",
-    researchCard3Tag2: "수리실험",
-    researchCard3Tag3: "검증",
     researchCard4Desc:
       "연안재해가 사회와 경제에 미치는 영향을 평가하고 기후적응과 회복력 향상 방안을 탐색합니다.",
-    researchCard4Tag1: "영향평가",
-    researchCard4Tag2: "기후적응",
-    researchCard4Tag3: "회복력",
     peopleSectionKicker: "구성원",
     peopleSectionTitle: "회복력 있는 해안을 만들어 가는 사람들",
     peopleSectionIntro:
@@ -316,6 +288,9 @@ const translations = {
     piName: "조준범",
     piNameSecondary: "Junbeom Jo",
     piAffiliation: "전북대학교 공과대학 토목공학과",
+    piMobileAffiliation: "전북대학교 공과대학\n토목공학과",
+    piMobileSummary: "조준범 교수는 폭풍해일과 집중호우가 겹칠 때 해안도시가 어떻게 침수되고, 그 피해가 경제적 손실로 어떻게 이어지는지 연구합니다.",
+    piCollaboration: "공동연구 문의",
     piKeyword1: "연안재해 모델링",
     piKeyword2: "복합침수",
     piKeyword3: "폭풍해일과 파랑",
@@ -351,7 +326,7 @@ const translations = {
     awardAcademicInstitution: "구마모토대학교 자연과학대학원",
     awardPosterTitle: "학술발표대회 우수논문상(포스터 부문)",
     awardPosterInstitution: "2018 학술발표대회 · 한국방재학회",
-    peopleStudentsHeading: "학생연구원",
+    peopleStudentsHeading: "학생 모집",
     studentsDetailTitle: "CReCS에서 함께 성장하는 연구자들",
     studentsLabel: "함께 성장하는 CReCS",
     studentsTitle: "CReCS와 함께할 연구자를 기다립니다",
@@ -441,7 +416,7 @@ const translations = {
     inquiryStep1Title: "자료 준비",
     inquiryStep1Description: "이력서와 성적증명서를 준비하고\n관심 있는 연구 주제를 짧게 정리해 주세요.",
     inquiryStep2Title: "이메일 문의",
-    inquiryStep2Description: "간단한 자기소개와 희망 과정 또는 활동,\n시작 희망 시기를 함께 알려 주세요.",
+    inquiryStep2Description: "희망 과정이나 활동, 시작 시기와 함께\n간단한 자기소개와 준비한 자료를 보내 주세요.",
     inquiryStep3Title: "연구 주제 면담",
     inquiryStep3Description: "관심 분야와 가능한 연구 주제를 논의하고\n이후 절차를 안내합니다.",
     admissionsLabel: "입학 및 재정 지원",
@@ -485,8 +460,7 @@ const translations = {
     viewOpportunitiesCta: "지원 안내 보기",
     advisingLabel: "재학생 안내",
     advisingTitle: "학생 상담",
-    advisingDescription:
-      "학생 상담은 사전 예약제로 운영합니다.\n가능한 시간을 선택하고 상담 주제를 간단히 적어 주세요.\n예약 요청은 확인 후 확정됩니다.",
+    advisingDescription: "상담은 25분간 진행합니다.\n대면 또는 비대면을 선택하고 상담 주제를 간단히 적어 주세요.\n신청 내용을 확인한 뒤 예약을 확정합니다.",
     advisingStatus: "온라인 예약 가능",
     advisingEmailCta: "학생 상담 예약하기",
     visitLabel: "방문 전 안내",
@@ -521,13 +495,15 @@ function renderConferencePresentations(language) {
   document.querySelectorAll("[data-conference-list]").forEach((container) => {
     const presentations = window.conferencePresentations[container.dataset.conferenceList] || [];
     const years = [...new Set(presentations.map((presentation) => presentation.year))].sort((a, b) => b - a);
+    const previous = new Map([...container.querySelectorAll("details")].map(group => [group.dataset.year, group.open]));
     container.replaceChildren();
 
     years.forEach((year, yearIndex) => {
       const yearPresentations = presentations.filter((presentation) => presentation.year === year);
       const details = document.createElement("details");
       details.className = "conference-year-group";
-      details.open = yearIndex === 0;
+      details.dataset.year = String(year);
+      details.open = previous.get(String(year)) ?? yearIndex === 0;
 
       const summary = document.createElement("summary");
       const yearLabel = document.createElement("span");
@@ -552,6 +528,12 @@ function renderConferencePresentations(language) {
         venue.className = "conference-venue";
         venue.append(document.createTextNode(language === "ko" ? (presentation.venueKo || presentation.venue) : presentation.venue));
 
+        if (presentation.date) {
+          const stamp = document.createElement("time");
+          stamp.dateTime = String(presentation.year);
+          stamp.textContent = String(presentation.year);
+          venue.append(", ", stamp);
+        }
         if (presentation.accepted) {
           const status = document.createElement("span");
           status.className = "conference-status";
@@ -566,6 +548,119 @@ function renderConferencePresentations(language) {
       details.append(summary, list);
       container.append(details);
     });
+  });
+}
+
+function renderHomeTopics(language) {
+  const grid = document.querySelector(".research-grid");
+  const strip = document.querySelector(".research-topics");
+  if (!grid || !strip) return;
+
+  const cards = document.createDocumentFragment();
+  const links = document.createDocumentFragment();
+  window.crecsThemes.forEach((theme, i) => {
+    const text = theme[language];
+    const link = document.createElement("a");
+    link.href = "research.html#" + theme.id;
+    link.textContent = text.label;
+    link.dataset.theme = theme.id;
+    links.append(link);
+    const card = link.cloneNode(false);
+    card.className = "research-card";
+    card.innerHTML = '<div class="card-top"><span class="card-number"></span><span class="card-accent" aria-hidden="true"></span></div>' +
+      '<h3></h3><p class="card-description"></p><div class="card-tags"></div>';
+    card.querySelector(".card-number").textContent = String(i + 1).padStart(2, "0");
+    card.querySelector("h3").textContent = text.label;
+    card.querySelector(".card-description").textContent = text.question;
+    for (const tag of text.tags) {
+      const span = document.createElement("span");
+      span.textContent = tag;
+      card.querySelector(".card-tags").append(span);
+    }
+    cards.append(card);
+  });
+  strip.replaceChildren(links);
+  grid.replaceChildren(cards);
+  strip.parentElement.setAttribute("aria-label", translations[language].researchLabel);
+}
+
+function updateMenuLabel() {
+  const toggle = document.querySelector(".menu-button");
+  const open = toggle.getAttribute("aria-expanded") === "true";
+  toggle.querySelector(".sr-only").textContent = document.documentElement.lang === "ko"
+    ? (open ? "메뉴 닫기" : "메뉴 열기") : (open ? "Close menu" : "Open menu");
+}
+
+function setupMobileMenu() {
+  const toggle = document.querySelector(".menu-button");
+  const menu = document.querySelector(".mobile-nav");
+  function setOpen(open) {
+    menu.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    updateMenuLabel();
+    if (open) menu.scrollTop = 0;
+  }
+  toggle.addEventListener("click", () => setOpen(!menu.classList.contains("is-open")));
+  document.addEventListener("keydown", event => {
+    if (event.key === "Escape" && menu.classList.contains("is-open")) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  function closeOutside(event) {
+    if (menu.classList.contains("is-open") && !menu.contains(event.target) && !toggle.contains(event.target)) setOpen(false);
+  }
+  document.addEventListener("click", closeOutside);
+  document.addEventListener("focusin", closeOutside);
+  menu.addEventListener("click", event => {
+    if (event.target.closest("a")) setOpen(false);
+  });
+  matchMedia("(max-width: 1120px)").addEventListener("change", () => setOpen(false));
+}
+
+// Wait for translated sections and their fonts, without overriding a visitor's own scrolling.
+function restoreEntrySection() {
+  const hash = location.hash;
+  const target = document.getElementById(hash.slice(1));
+  if (!target || userNavigated || !target.getClientRects().length) return;
+  const align = () => {
+    if (location.hash !== hash || userNavigated || !target.isConnected) return;
+    target.scrollIntoView({block: "start", behavior: "instant"});
+  };
+  align();
+  document.fonts?.ready.then(() => requestAnimationFrame(align));
+}
+let userNavigated = false;
+for (const type of ["wheel", "touchmove", "pointerdown", "keydown"]) {
+  window.addEventListener(type, () => { userNavigated = true; }, {once: true, passive: true});
+}
+
+// The local preview and its editing tools must never count as visitor activity.
+function setupAnalytics() {
+  if (location.hostname !== "crecs.jbnu.ac.kr") return;
+  const measurement = "G-11746WW62N";
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  window.gtag("js", new Date());
+  window.gtag("config", measurement);
+  const tag = document.createElement("script");
+  tag.async = true;
+  tag.src = "https://www.googletagmanager.com/gtag/js?id=" + measurement;
+  document.head.append(tag);
+  const track = (name, fields = {}) => window.gtag("event", name, {
+    site_language: document.documentElement.lang, ...fields,
+  });
+  document.addEventListener("crecs:emailcopied", () => track("application_email_copy"));
+  document.addEventListener("click", event => {
+    const link = event.target.closest("a");
+    if (!link) return;
+    if (link.dataset.theme) {
+      track("research_topic_click", {
+        theme_id: link.dataset.theme,
+        link_area: link.closest(".research-topics") ? "strip" : "card",
+      });
+    }
+    if (link.hostname === "cal.com" && link.pathname.endsWith("/student-advising")) track("advising_booking_click");
   });
 }
 
@@ -589,6 +684,10 @@ function setLanguage(language) {
 
   document.querySelector(".desktop-nav").setAttribute("aria-label", language === "ko" ? "주 메뉴" : "Primary navigation");
 
+  document.querySelector(".mobile-nav").setAttribute("aria-label", language === "ko" ? "모바일 메뉴" : "Mobile navigation");
+  document.querySelector(".language-switch").setAttribute("aria-label", language === "ko" ? "언어 선택" : "Language selection");
+  updateMenuLabel();
+  renderHomeTopics(language);
   renderConferencePresentations(language);
 
   document.querySelectorAll("[data-lang]").forEach((button) => {
@@ -624,7 +723,16 @@ function storeLanguage(storage, key, language) {
 function chooseLanguage(language) {
   visitorSelectedLanguage = true;
   storeLanguage("localStorage", preferenceKey, language);
+  const url = new URL(location.href);
+  url.searchParams.set("lang", language);
+  if (url.href !== location.href && location.protocol.startsWith("http")) {
+    history.replaceState(history.state, "", url);
+  }
+  const target = document.getElementById(location.hash.slice(1));
+  const top = target?.getBoundingClientRect().top;
+  const onSection = top != null && top >= -24 && top < innerHeight * 0.5;
   setLanguage(language);
+  if (onSection) document.getElementById(target.id)?.scrollIntoView({behavior: "instant"});
 }
 
 async function detectRegionLanguage() {
@@ -678,19 +786,11 @@ document.addEventListener("DOMContentLoaded", async () => {
     button.addEventListener("click", () => chooseLanguage(button.dataset.lang));
   });
 
-  const menuButton = document.querySelector(".menu-button");
-  const mobileMenu = document.querySelector(".mobile-nav");
-  menuButton.addEventListener("click", () => {
-    const isOpen = mobileMenu.classList.toggle("is-open");
-    menuButton.setAttribute("aria-expanded", String(isOpen));
-  });
-  mobileMenu.addEventListener("click", (event) => {
-    if (event.target.matches("a")) {
-      mobileMenu.classList.remove("is-open");
-      menuButton.setAttribute("aria-expanded", "false");
-    }
-  });
-
+  setupMobileMenu();
   const language = await initialLanguage;
-  if (!visitorSelectedLanguage) setLanguage(language);
+  if (!visitorSelectedLanguage) {
+    setLanguage(language);
+    restoreEntrySection();
+  }
 });
+setupAnalytics();

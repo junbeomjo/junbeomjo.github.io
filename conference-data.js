@@ -1,9 +1,9 @@
 window.conferencePresentations = {
   oral: [
-    { year: 2026, authors: "Junbeom Jo, Yuji Araki, Toshitaka Baba, Sooyoul Kim, and Nobuhito Mori", title: "Influence of tidal phase on sequential surge oscillations and coastal flooding in Tokyo Bay", venue: "第73回海岸工学講演会, Japan, 2026", accepted: true },
-    { year: 2026, authors: "Nobuhi Fukui, Junbeom Jo, and Nobuhito Mori", title: "Future assessment of storm surge inundation damage in a metropolitan area using a subgrid Model", venue: "第73回海岸工学講演会, Japan, 2026", accepted: true },
-    { year: 2026, authors: "Xiang Kai, Junbeom Jo, and Sooyoul Kim", title: "中国福建省沿岸における将来の高潮災害リスク評価―台風経路の分岐特性に着目して―", venue: "第73回海岸工学講演会, Japan, 2026", accepted: true },
-    { year: 2026, authors: "Koichiro Hotta, Junbeom Jo, Sooyoul Kim, and Nobuhito Mori", title: "Impact of future climate change on wave overtopping-induced floods at Kansai International Airport, Osaka Bay, Japan", venue: "第73回海岸工学講演会, Japan, 2026", accepted: true },
+    { year: 2026, authors: "Xiang Kai, Junbeom Jo, and Sooyoul Kim", title: "中国福建省沿岸における将来の高潮災害リスク評価―台風経路の分岐特性に着目して―", venue: "第73回海岸工学講演会, Oita, Japan", date: "2026-11-13" },
+    { year: 2026, authors: "Koichiro Hotta, Junbeom Jo, Sooyoul Kim, and Nobuhito Mori", title: "Impact of future climate change on wave overtopping-induced floods at Kansai International Airport, Osaka Bay, Japan", venue: "第73回海岸工学講演会, Oita, Japan", date: "2026-11-13" },
+    { year: 2026, authors: "Junbeom Jo, Yuji Araki, Toshitaka Baba, Sooyoul Kim, and Nobuhito Mori", title: "Influence of tidal phase on sequential surge oscillations and coastal flooding in Tokyo Bay", venue: "第73回海岸工学講演会, Oita, Japan", date: "2026-11-11" },
+    { year: 2026, authors: "Nobuki Fukui, Junbeom Jo, and Nobuhito Mori", title: "Future assessment of storm surge inundation damage in a metropolitan area using a subgrid Model", venue: "第73回海岸工学講演会, Oita, Japan", date: "2026-11-11" },
     {"year": 2026, "authors": "Koichiro Hotta, Junbeom Jo, and Sooyoul Kim", "title": "Future change of wave overtopping-induced flooding at Kansai International Airport, Japan using d4PDF ensemble typhoons", "titleKo": "d4PDF 대규모 앙상블 태풍을 이용한 일본 간사이국제공항 월파 침수의 장래 변화 평가", "venue": "33rd KSCOE Fall Conference, Korea, 2026", "venueKo": "한국해안·해양공학회 제33차 추계학술대회, 한국, 2026"},
     { year: 2026, authors: "Junbeom Jo and Nobuhito Mori", title: "Projected Impacts of Climate Change on Storm Surge Inundation and Economic Loss in Tokyo Bay", venue: "23rd Annual Meeting Asia Oceania Geosciences Society, Japan, 2026" },
     { year: 2026, authors: "Junbeom Jo and Nobuhito Mori", title: "Scenario-based Evaluation of Coastal Flooding and Economic Loss under Typhoon Intensity", venue: "DPRI Annual Meeting, Japan, 2026" },

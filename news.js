@@ -18,7 +18,7 @@
   };
   const stories = [
     {
-      id: "conference", date: "2026-10-15", image: "assets/news-20261015-joint-workshop.jpg",
+      id: "conference", relatedTheme: "climate-impacts", date: "2026-10-15", image: "assets/news-20261015-joint-workshop.jpg",
       width: 1600, height: 900, category: {ko: "학술교류", en: "ACADEMIC EXCHANGE"},
       ko: {
         title: "한국·일본·대만 연안 기후변화 공동 워크숍 참가",
@@ -39,13 +39,19 @@
 
   const isHome = document.body.dataset.page === "home";
 
+  function escapeText(value) {
+    const span = document.createElement("span");
+    span.textContent = value;
+    return span.innerHTML.replaceAll('"', "&quot;");
+  }
+
   function card(story, lang) {
     const text = story[lang];
     const summary = isHome && text.homeSummary ? text.homeSummary : text.summary;
     return `<article class="news-card"><a class="news-card-link" href="news.html?story=${story.id}">
-      <div class="news-card-media"><img src="${story.image}" alt="${text.caption || text.title}" width="${story.width || 1200}" height="${story.height || 800}" loading="lazy"></div>
+      <div class="news-card-media"><img src="${story.image}" alt="${escapeText(text.caption || text.title)}" width="${story.width || 1200}" height="${story.height || 800}" loading="lazy"></div>
       <div class="news-card-content"><div class="news-card-meta"><span class="news-category">${story.category[lang]}</span><time datetime="${story.date}">${story.date.replaceAll("-", ".")}</time></div>
-      <h3>${text.title}</h3><p>${summary}</p><span class="news-read">${copy[lang].read}<span aria-hidden="true">↗</span></span></div>
+      <h3>${escapeText(text.title)}</h3><p>${escapeText(summary)}</p><span class="news-read">${copy[lang].read}<span aria-hidden="true">↗</span></span></div>
     </a></article>`;
   }
 
@@ -72,13 +78,15 @@
     document.title = `${story ? story[lang].title : strings.archiveTitle} | CReCS Lab`;
     if (!story) return;
     const paragraphs = (Array.isArray(story[lang].body) ? story[lang].body : [story[lang].body]).filter(Boolean);
+    const theme = window.crecsThemes.find(item => item.id === story.relatedTheme);
     const relatedStories = stories.filter((item) => item.id !== story.id).slice(0, 2);
     detail.innerHTML = `<div class="section-inner news-story-inner">
       <a class="news-back-link" href="news.html"><span aria-hidden="true">←</span> ${strings.back}</a>
       <header class="news-story-header"><div class="news-card-meta"><span class="news-category">${story.category[lang]}</span><time datetime="${story.date}">${story.date.replaceAll("-", ".")}</time></div>
-      <h1>${story[lang].title}</h1><p class="news-story-lead">${story[lang].summary}</p></header>
-      <figure class="news-story-figure"><img src="${story.image}" alt="${story[lang].caption || story[lang].title}" width="${story.width || 1200}" height="${story.height || 800}">${story[lang].caption ? `<figcaption>${story[lang].caption}</figcaption>` : ""}</figure>
-      ${paragraphs.length ? `<div class="news-story-body">${paragraphs.map((paragraph) => `<p>${paragraph}</p>`).join("")}</div>` : ""}
+      <h1>${escapeText(story[lang].title)}</h1><p class="news-story-lead">${escapeText(story[lang].summary)}</p></header>
+      <figure class="news-story-figure"><a href="${story.image}" target="_blank" rel="noopener" aria-label="${lang === "ko" ? "사진 크게 보기" : "View full-size photo"}"><img src="${story.image}" alt="${escapeText(story[lang].caption || story[lang].title)}" width="${story.width || 1200}" height="${story.height || 800}"></a>${story[lang].caption ? `<figcaption>${escapeText(story[lang].caption)}</figcaption>` : ""}</figure>
+      ${paragraphs.length ? `<div class="news-story-body">${paragraphs.map((paragraph) => `<p>${escapeText(paragraph)}</p>`).join("")}</div>` : ""}
+      ${theme ? `<a class="section-page-link story-research-link" href="research.html#${theme.id}"><span>${lang === "ko" ? "관련 연구" : "Related research"} · ${escapeText(theme[lang].label)}</span><span aria-hidden="true">→</span></a>` : ""}
       ${relatedStories.length ? `<div class="news-more-heading"><h2>${strings.related}</h2></div><div class="news-grid news-grid-related">${relatedStories.map((item) => card(item, lang)).join("")}</div>` : ""}
     </div>`;
   }

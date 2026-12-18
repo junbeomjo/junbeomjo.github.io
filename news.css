@@ -84,3 +84,7 @@ html[lang="ko"] .news-section, html[lang="ko"] .news-archive-main, html[lang="ko
   .news-story-lead { font-size: 16px; }
   .news-story-body { font-size: 16px; margin-top: 28px; }
 }
+
+.news-story-figure > a { display: block; cursor: zoom-in; }
+.story-research-link { margin: 32px 0 0; white-space: normal; line-height: 1.5; }
+.story-research-link + .news-more-heading { margin-top: 48px; }

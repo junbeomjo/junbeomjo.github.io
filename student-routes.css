@@ -1,0 +1,100 @@
+.inquiry-email {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  margin: -5px 0 12px;
+}
+
+.inquiry-email a {
+  color: var(--ink-deep);
+  font-size: 16px;
+  font-weight: 700;
+  user-select: all;
+  -webkit-user-select: all;
+}
+
+.inquiry-email a:hover,
+.inquiry-email a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.inquiry-email button {
+  padding: 7px 10px;
+  min-height: 34px;
+  min-width: 6.5em;
+  border-radius: 4px;
+  border: 1px solid rgba(25, 122, 158, 0.35);
+  background: #f1f8fb;
+  color: #075f80;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.inquiry-email button:is(:hover, :focus-visible) {
+  background: #def0f7;
+  border-color: var(--coastal);
+}
+
+.inquiry-email [role="status"],
+.inquiry-subject {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #4b657b;
+}
+
+.inquiry-subject {
+  display: block;
+  margin-top: 12px;
+}
+
+.advising-panel .map-link {
+  min-height: 42px;
+  margin-top: 8px;
+  color: #9dd7e8;
+}
+
+.advising-panel .map-link:is(:hover, :focus-visible) {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Keep the booking button and building map close together on phones. */
+@media (max-width: 760px) {
+  #student-advising,
+  #how-to-inquire {
+    padding-block: 48px;
+  }
+
+  :is(#student-advising, #how-to-inquire) .detail-section-heading {
+    margin-bottom: 28px;
+  }
+
+  .advising-main,
+  .advising-panel aside {
+    padding: 24px;
+  }
+
+  .advising-main p {
+    margin: 20px 0;
+    font-size: 17px;
+    line-height: 1.6;
+  }
+
+  .advising-main > a {
+    gap: 12px;
+    padding: 10px 16px;
+  }
+
+  .advising-panel aside p {
+    margin-top: 10px;
+  }
+
+  .process-grid h3 {
+    margin-top: 24px;
+  }
+}

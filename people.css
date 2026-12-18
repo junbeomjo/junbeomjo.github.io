@@ -1,0 +1,102 @@
+/* Keep the portrait and contact details together on wide screens. */
+.pi-detail-layout {
+  grid-template-areas:
+    "sidebar intro"
+    "sidebar records";
+  row-gap: 0;
+}
+
+.pi-detail-sidebar { grid-area: sidebar; }
+.pi-introduction { grid-area: intro; padding-top: 12px; }
+.pi-detail-content { grid-area: records; padding-top: 0; }
+.pi-mobile-affiliation,
+.pi-mobile-summary { display: none; }
+
+.pi-contact-card .profile-links {
+  margin: 0 0 22px;
+  padding: 0 0 22px;
+  border-top: none;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.pi-contact-card dt,
+.pi-contact-card > p {
+  color: #adc4d8;
+}
+
+@media (max-width: 760px) {
+  .people-detail-section { padding-top: 54px; }
+  .people-detail-section .detail-section-heading { margin-bottom: 20px; }
+
+  .pi-detail-layout {
+    grid-template-columns: minmax(0, 1fr) clamp(78px, 26vw, 146px);
+    grid-template-areas:
+      "identity portrait"
+      "overview overview"
+      "contact contact"
+      "records records";
+    gap: 16px 12px;
+  }
+
+  .pi-introduction,
+  .pi-detail-sidebar { display: contents; }
+  .pi-identity { grid-area: identity; align-self: center; }
+  .pi-detail-portrait { grid-area: portrait; align-self: center; }
+  .pi-overview { grid-area: overview; }
+
+  .pi-identity .pi-role {
+    margin-bottom: 8px;
+    font-size: 12px;
+  }
+
+  .pi-detail-name { gap: 5px 10px; }
+  .pi-detail-name h3 { font-size: clamp(26px, 8vw, 42px); }
+  .pi-detail-name span { font-size: 15px; color: #455a70; }
+  .pi-identity .pi-affiliation,
+  .pi-detail-summary { display: none; }
+
+  .pi-mobile-affiliation {
+    display: block;
+    margin: 9px 0 0;
+    color: #455a70;
+    font-size: 14px;
+    line-height: 1.45;
+    white-space: pre-line;
+  }
+
+  .pi-mobile-summary {
+    display: block;
+    margin: 0;
+    color: #364e65;
+    font-size: 16px;
+    line-height: 1.55;
+  }
+
+  .pi-overview .detail-cta {
+    min-height: 36px;
+    margin-top: 6px;
+  }
+
+  .pi-contact-card {
+    grid-area: contact;
+    padding: 20px 22px;
+  }
+
+  .pi-contact-card > p { margin-bottom: 12px; }
+  .pi-contact-card .profile-links {
+    gap: 6px 24px;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+  }
+
+  .pi-contact-card .profile-links a { min-height: 26px; }
+  .pi-contact-card dl { gap: 10px; }
+  .pi-detail-content .profile-records { margin-top: 32px; }
+}
+
+@media (max-width: 350px) {
+  .people-detail-section .section-kicker { font-size: 12px; }
+  .pi-detail-name { column-gap: 7px; }
+  .pi-detail-name h3 { font-size: 25px; }
+  .pi-mobile-affiliation { font-size: 13px; }
+}

@@ -1,11 +1,11 @@
-/* Research page with language-specific figures preserved from the supplied slides. */
+/* Both languages use the same original English figures. */
 (() => {
   const assets = "assets/research/";
   const themes = [
     {
       id: "compound-flooding", image: "compound-inundation.webp",
       ko: {
-        title: "복합침수 모델링", short: "복합침수 모델링",
+        title: "복합침수 모델링",
         summary: "폭풍해일·파랑·강우·하수관 역류가 함께 작용하는 해안도시 침수를 재현하고 예측합니다.",
         lead: "여러 원인이 겹치는 해안도시 침수",
         description: "폭풍해일과 파랑, 집중호우, 하수관 역류는 서로 영향을 주며 해안도시의 침수를 일으킵니다. 이러한 과정을 결합한 수치모형으로 물이 어디로 유입되고, 얼마나 넓고 깊게 퍼지는지 분석합니다.",
@@ -14,7 +14,7 @@
         captions: ["해안도시에서 침수를 일으키는 바닷물 유입, 강우 유출, 하수관 역류의 경로", "간사이공항의 원인별 침수와 복합침수 계산 결과"],
       },
       en: {
-        title: "Compound Flood Modeling", short: "Compound Flood Modeling",
+        title: "Compound Flood Modeling",
         summary: "We model coastal urban flooding driven by interacting storm surges, waves, rainfall, and sewer backflow.",
         lead: "Multiple pathways to coastal urban flooding",
         description: "Storm surges, waves, intense rainfall, and sewer backflow interact to inundate coastal cities. Coupled numerical models help us identify where water enters and predict how far and how deep it spreads.",
@@ -22,15 +22,12 @@
         tags: ["Coupled models", "Urban flooding", "Sewer backflow"],
         captions: ["Coastal flood pathways: seawater inflow, rainfall runoff, and sewer backflow", "Simulated individual flood mechanisms and compound inundation at Kansai International Airport"],
       },
-      papers: [
-        {title: "Coastal and pluvial compound flooding of surge, wave, tide, rainfall-runoff, sewer flow, and seawall failure at coastal urban areas", meta: "Journal of Hydrology · 2025", href: "https://doi.org/10.1016/j.jhydrol.2025.133698"},
-        {title: "Combined storm surge and wave overtopping inundation based on fully coupled storm surge-wave-tide model", meta: "Coastal Engineering · 2024", href: "https://doi.org/10.1016/j.coastaleng.2023.104448"},
-      ],
+      papers: getRelatedPapers(1),
     },
     {
       id: "storm-surge", image: "surge-probability.webp",
       ko: {
-        title: "폭풍해일 확률분석", short: "폭풍해일 확률분석",
+        title: "폭풍해일 확률분석",
         summary: "장기간 수치모의와 통계분석으로 드문 극한 폭풍해일의 규모와 발생확률을 추정합니다.",
         lead: "극한 폭풍해일의 규모 추정",
         description: "장기간의 수치모의 자료를 통계적으로 분석하여 한반도와 주변 해역의 극한 폭풍해일 높이를 추정합니다. 지역별 특성과 재현기간별 해일 규모를 비교하고 연안 방재계획에 필요한 기초자료를 마련합니다.",
@@ -40,7 +37,7 @@
         noteTitle: "100년 빈도란?", note: "매년 그 높이를 초과할 확률이 약 1%라는 뜻입니다. 100년에 한 번만 발생한다는 의미는 아닙니다.",
       },
       en: {
-        title: "Probabilistic Storm Surge Analysis", short: "Storm Surge Analysis",
+        title: "Probabilistic Storm Surge Analysis",
         summary: "We combine long-term numerical simulations and statistics to estimate the magnitude and probability of extreme storm surges.",
         lead: "Estimating rare, extreme storm surges",
         description: "We use statistical analysis of long-term simulations to estimate extreme surge heights around the Korean Peninsula and neighboring seas. Comparisons across regions and return periods provide a basis for coastal flood planning.",
@@ -49,15 +46,12 @@
         captions: ["Example 100-year return water-level distribution around the Korean Peninsula and neighboring seas"],
         noteTitle: "What is a 100-year return level?", note: "It has an approximately 1% chance of being exceeded in any given year. It does not mean that an event occurs only once every 100 years.",
       },
-      papers: [
-        {title: "Statistical prediction of peak surge height from tropical cyclones under idealized coastal bathymetry", meta: "Coastal Engineering Journal · 2026", href: "https://doi.org/10.1080/21664250.2026.2630529"},
-        {title: "Numerical study on tide-surge interaction and sequential surge oscillations in Tokyo Bay", meta: "Ocean Engineering · 2026", href: "https://doi.org/10.1016/j.oceaneng.2026.125439"},
-      ],
+      papers: getRelatedPapers(2),
     },
     {
       id: "climate-impacts", image: "climate-tide-flood.webp",
       ko: {
-        title: "기후변화에 따른 침수영향", short: "기후변화와 연안 침수",
+        title: "기후변화에 따른 침수영향",
         summary: "태풍강도·해수면 상승·조석 조건의 변화가 침수 범위와 깊이에 미치는 영향을 분석합니다.",
         lead: "기후변화 요인별 침수영향 비교",
         description: "태풍강도, 해수면 상승, 높은 조위를 단계적으로 반영하여 각 요인이 침수에 미치는 영향을 분석합니다. 여러 조건이 함께 작용할 때 수위와 침수 범위·깊이가 어떻게 달라지는지 비교합니다.",
@@ -67,7 +61,7 @@
         scenarios: ["현재 조건", "+4°C 미래", "+ 해수면 상승", "+ 천문조위"], rows: ["최대 수위 (m)", "육지 침수심 (m)"], swipe: "좌우로 넘겨 네 가지 조건을 비교해 보세요 →",
       },
       en: {
-        title: "Climate Change Impacts on Coastal Flooding", short: "Climate Change Impacts",
+        title: "Climate Change Impacts on Coastal Flooding",
         summary: "We assess how changes in typhoon intensity, sea level, and tidal conditions affect flood extent and depth.",
         lead: "Separating the contributions to future flooding",
         description: "We introduce changes in typhoon intensity, sea level, and tidal conditions step by step to examine their individual contributions. Combined scenarios show how these factors affect water levels, inundation extent, and flood depth.",
@@ -76,14 +70,12 @@
         captions: ["Maximum water levels and land inundation depths for a Tokyo Bay case study. +4°C denotes the warming scenario used in this example."],
         scenarios: ["Present", "+4°C warming", "+ Sea-level rise", "+ Astronomical tide"], rows: ["Maximum water level (m)", "Land flood depth (m)"], swipe: "Swipe to compare all four scenarios →",
       },
-      papers: [
-        {title: "Contributions of climate and background mean-water level changes to storm surge inundation and damage under Typhoon Faxai in Tokyo Bay", meta: "Scientific Reports · 2026", href: "publications.html#under-review", underReview: true},
-      ],
+      papers: getRelatedPapers(3),
     },
     {
       id: "coastal-risk", image: "risk-inundation.webp",
       ko: {
-        title: "연안재해 위험평가", short: "연안재해 위험평가",
+        title: "연안재해 위험평가",
         summary: "태풍과 폭풍해일이 도시침수와 경제적 피해로 이어지는 과정을 평가합니다.",
         lead: "태풍에서 도시의 경제적 피해까지",
         description: "태풍 강도 변화가 폭풍해일과 침수에 미치는 영향을 분석하고, 침수로 인한 건물과 자산의 경제적 피해를 평가합니다.\n특히 수위와 침수 깊이가 임계 수준을 넘을 때 피해가 급격히 커지는 비선형적 관계를 살펴봅니다.",
@@ -95,7 +87,7 @@
         graphTitle: "피해는 비선형적으로 커질 수 있습니다", graphNote: "개념도 · 특정 계산 결과를 나타내지 않습니다", xAxis: "태풍강도 증가", yAxis: "상대적 영향", legend: ["폭풍해일고", "침수 범위", "경제적 피해"],
       },
       en: {
-        title: "Coastal Hazard Risk Assessment", short: "Coastal Risk Assessment",
+        title: "Coastal Hazard Risk Assessment",
         summary: "We evaluate how typhoons and storm surges lead to urban inundation and economic losses.",
         lead: "Connecting typhoons to economic losses",
         description: "We examine how changes in typhoon intensity affect storm surges and inundation, then evaluate damage to exposed buildings and assets. We focus on nonlinear amplification, where losses can rise sharply once water levels and flooding exceed critical thresholds.",
@@ -106,10 +98,7 @@
         stepDetails: ["Lower pressure, stronger winds", "Higher coastal water levels", "Greater extent and depth", "Damage to buildings and assets"],
         graphTitle: "Losses can increase nonlinearly", graphNote: "Conceptual illustration · not a simulation result", xAxis: "Increasing typhoon intensity", yAxis: "Relative impact", legend: ["Surge height", "Flood extent", "Economic losses"],
       },
-      papers: [
-        {title: "Cascading amplification from typhoon-intensity perturbations to potential surge-induced residential damage in Tokyo Bay", meta: "International Journal of Disaster Risk Reduction · 2026", href: "publications.html#under-review", underReview: true},
-        {title: "Analysis of Flood Risk in Ulsan Metropolitan City, South Korea, Considering Urban Development and Changes in Weather Factors", meta: "Water · 2025", href: "https://doi.org/10.3390/w17192800"},
-      ],
+      papers: getRelatedPapers(4),
     },
   ];
   const copy = {
@@ -140,8 +129,11 @@
     const index = themes.indexOf(theme);
     const file = `${assets}theme-${index + 1}-en.webp?v=6`;
     const [width, height] = figureSizes[index];
+    const preview = assets + "theme-" + (index + 1) + "-preview.webp";
+    const sizes = index === 3 ? "(max-width: 760px) 95vw, min(95vw, 1420px)" : "(max-width: 760px) 95vw, min(50vw, 740px)";
+    const candidates = index === 0 ? preview + " 800w, " + assets + "theme-1-large.webp 1480w" : preview + " 800w, " + file + " " + width + "w";
     const label = lang === "ko" ? `${text.title} 그림 크게 보기` : `View ${text.title} figure at full size`;
-    return `<figure class="research-original-figure"><a href="${file}" target="_blank" rel="noopener" aria-label="${escape(label)}"><img src="${file}" alt="${escape(text.title)}" width="${width}" height="${height}" loading="lazy" decoding="async"></a></figure>`;
+    return `<figure class="research-original-figure"><a href="${file}" target="_blank" rel="noopener" aria-label="${escape(label)}"><img src="${preview}" srcset="${candidates}" sizes="${sizes}" alt="${escape(text.captions.join(". "))}" width="${width}" height="${height}" loading="lazy" decoding="async"></a></figure>`;
   }
   let renderedLanguage;
   function render() {
@@ -151,7 +143,7 @@
     const ui = copy[lang];
     document.querySelectorAll("[data-research-i18n]").forEach(el => { el.textContent = ui[el.dataset.researchI18n]; });
     document.querySelectorAll("[data-research-subnav]").forEach(nav => {
-      nav.innerHTML = themes.map((theme, i) => `<a href="#${theme.id}"><span>0${i + 1}</span><strong>${escape(theme[lang].short)}</strong></a>`).join("");
+      nav.innerHTML = themes.map((theme, i) => `<a href="#${theme.id}"><span>0${i + 1}</span><strong>${escape(window.crecsThemes[i][lang].label)}</strong></a>`).join("");
     });
     document.querySelectorAll("[data-research-details]").forEach(container => {
       container.innerHTML = themes.map((theme, i) => {
@@ -161,7 +153,7 @@
           <div class="research-theme-layout"><div class="research-theme-text"><h3>${escape(text.lead)}</h3><p>${escape(text.description)}</p>
           <ul class="research-theme-points">${text.points.map(p => `<li>${escape(p)}</li>`).join("")}</ul>
           <div class="research-theme-tags">${text.tags.map(t => `<span>${escape(t)}</span>`).join("")}</div>
-          <div class="research-related"><h3>${ui.related}</h3><div class="research-related-list">${theme.papers.map(p => `<a href="${p.href}"${p.href.startsWith("https:") ? ' target="_blank" rel="noreferrer"' : ""}><small>${escape(p.meta)}${p.underReview ? ` · ${ui.review}` : ""}</small><span>${escape(p.title)}<b aria-hidden="true">↗</b></span></a>`).join("")}</div></div></div>
+          <div class="research-related"><h3>${ui.related}</h3><div class="research-related-list">${theme.papers.map(p => `<a href="${escape(p.href)}"${p.href.startsWith("https:") ? ' target="_blank" rel="noreferrer"' : ""}><small>${escape(p.meta)}${p.underReview ? ` · ${ui.review}` : ""}</small><span>${escape(p.title)}<b aria-hidden="true">↗</b></span></a>`).join("")}</div></div></div>
           <div class="research-theme-visual">${visual(theme, text, lang)}</div></div></div></section>`;
       }).join("");
     });

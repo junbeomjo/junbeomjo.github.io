@@ -3,18 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="script.js?v=15"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-11746WW62N"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-11746WW62N');
-    </script>
+    <script src="script.js?v=16"></script>
     <meta
       name="description"
-      content="CReCS Lab advances science and engineering for climate-resilient coastal systems."
+      content="The CReCS Lab at Jeonbuk National University studies coastal flooding, storm surges and building damage in a changing climate."
     />
     <title>CReCS Lab | Climate-Resilient Coastal Systems</title>
     <link rel="icon" href="favicon.ico?v=3" sizes="any" />
@@ -27,15 +19,20 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20" />
-    <link rel="stylesheet" href="news.css?v=2" />
-    <script defer blocking="render" src="news.js?v=7"></script>
+    <link rel="stylesheet" href="styles.css?v=21" />
+    <link rel="stylesheet" href="news.css?v=3" />
+    <script defer src="research-data.js?v=1"></script>
+    <script defer src="publication-data.js?v=1"></script>
+    <link rel="stylesheet" href="publications.css?v=1" />
+    <script defer src="publications.js?v=1"></script>
+    <script defer src="student-routes.js?v=1"></script>
+    <script defer blocking="render" src="news.js?v=8"></script>
   </head>
   <body data-page="home">
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="index.html" aria-label="CReCS Lab home">
-          <img src="assets/crecs-logo.png" alt="CReCS Lab — Climate-Resilient Coastal Systems" />
+          <img src="assets/crecs-logo-560.webp" width="560" height="224" alt="CReCS Lab — Climate-Resilient Coastal Systems" />
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
@@ -79,12 +76,9 @@
 
         <div class="hero-inner">
           <div class="hero-copy">
-            <p class="eyebrow" data-i18n="eyebrow">Coastal Engineering · Climate Adaptation · Resilience</p>
-            <h1 data-i18n="headline">Engineering Resilient Coasts for a Changing Climate</h1>
-            <p class="intro" data-i18n="intro">
-              The Climate-Resilient Coastal Systems (CReCS) Lab investigates compound coastal hazards and
-              assesses their impacts and risks to help build more resilient coastal communities.
-            </p>
+            <p class="eyebrow" data-i18n="eyebrow">Jeonbuk National University · Civil Engineering</p>
+            <h1 data-i18n="headline">Predicting coastal flooding and its impacts</h1>
+            <p class="intro" data-i18n="intro">The CReCS Lab studies how storm surges and heavy rainfall combine to flood coastal cities and estimates the resulting damage to buildings.</p>
             <div class="hero-actions">
               <a class="button button-primary" href="research.html">
                 <span data-i18n="researchCta">Explore Our Research</span>
@@ -103,12 +97,7 @@
 
           <div class="research-strip" id="research-summary" aria-label="Research areas">
             <p class="strip-label" data-i18n="researchLabel">Research areas</p>
-            <div class="research-topics">
-              <span data-i18n="topic1">Coastal Hazard Modeling</span>
-              <span data-i18n="topic2">Compound Flooding</span>
-              <span data-i18n="topic3">Computational &amp; Experimental Hydraulics</span>
-              <span data-i18n="topic4">Climate Risk &amp; Resilience</span>
-            </div>
+            <div class="research-topics"></div>
           </div>
         </div>
       </section>
@@ -145,75 +134,7 @@
             </div>
           </header>
 
-          <div class="research-grid">
-            <article class="research-card research-card-hazard">
-              <div class="card-top">
-                <span class="card-number">01</span>
-                <span class="card-accent" aria-hidden="true"></span>
-              </div>
-              <h3 data-i18n="topic1">Coastal Hazard Modeling</h3>
-              <p class="card-description" data-i18n="researchCard1Desc">
-                We simulate typhoons, waves, storm surges, and tides to understand and predict coastal hazards.
-              </p>
-              <div class="card-tags" aria-label="Keywords">
-                <span data-i18n="researchCard1Tag1">Typhoons</span>
-                <span data-i18n="researchCard1Tag2">Waves</span>
-                <span data-i18n="researchCard1Tag3">Storm Surge</span>
-                <span data-i18n="researchCard1Tag4">Tides</span>
-              </div>
-            </article>
-
-            <article class="research-card research-card-flooding">
-              <div class="card-top">
-                <span class="card-number">02</span>
-                <span class="card-accent" aria-hidden="true"></span>
-              </div>
-              <h3 data-i18n="topic2">Compound Flooding</h3>
-              <p class="card-description" data-i18n="researchCard2Desc">
-                We examine interactions among storm surge, waves, rainfall-runoff, drainage systems, and coastal
-                defenses.
-              </p>
-              <div class="card-tags" aria-label="Keywords">
-                <span data-i18n="researchCard2Tag1">Surge–Wave</span>
-                <span data-i18n="researchCard2Tag2">Rainfall–Runoff</span>
-                <span data-i18n="researchCard2Tag3">Drainage</span>
-                <span data-i18n="researchCard2Tag4">Overtopping</span>
-              </div>
-            </article>
-
-            <article class="research-card research-card-hydraulics">
-              <div class="card-top">
-                <span class="card-number">03</span>
-                <span class="card-accent" aria-hidden="true"></span>
-              </div>
-              <h3 data-i18n="topic3">Computational &amp; Experimental Hydraulics</h3>
-              <p class="card-description" data-i18n="researchCard3Desc">
-                We combine numerical analysis and hydraulic experiments to investigate complex coastal and urban
-                flows.
-              </p>
-              <div class="card-tags" aria-label="Keywords">
-                <span data-i18n="researchCard3Tag1">Numerical Models</span>
-                <span data-i18n="researchCard3Tag2">Hydraulic Experiments</span>
-                <span data-i18n="researchCard3Tag3">Validation</span>
-              </div>
-            </article>
-
-            <article class="research-card research-card-resilience">
-              <div class="card-top">
-                <span class="card-number">04</span>
-                <span class="card-accent" aria-hidden="true"></span>
-              </div>
-              <h3 data-i18n="topic4">Climate Risk &amp; Resilience</h3>
-              <p class="card-description" data-i18n="researchCard4Desc">
-                We assess socioeconomic impacts and explore pathways for climate adaptation and coastal resilience.
-              </p>
-              <div class="card-tags" aria-label="Keywords">
-                <span data-i18n="researchCard4Tag1">Impact Assessment</span>
-                <span data-i18n="researchCard4Tag2">Adaptation</span>
-                <span data-i18n="researchCard4Tag3">Resilience</span>
-              </div>
-            </article>
-          </div>
+          <div class="research-grid"></div>
         </div>
       </section>
 
@@ -293,7 +214,7 @@
           <div class="people-subsection student-subsection" id="students">
             <div class="subsection-heading">
               <span>02</span>
-              <h3 data-i18n="peopleStudentsHeading">Students</h3>
+              <h3 data-i18n="peopleStudentsHeading">Join the lab</h3>
             </div>
 
             <div class="students-panel">
@@ -332,95 +253,7 @@
             </div>
           </header>
 
-          <div class="publication-list">
-            <article class="publication-item">
-              <div class="publication-year">2026</div>
-              <div class="publication-content">
-                <p class="publication-meta">Ocean Engineering · Vol. 357 · 125439</p>
-                <h3>
-                  <a href="https://doi.org/10.1016/j.oceaneng.2026.125439" target="_blank" rel="noreferrer">
-                    Numerical study on tide-surge interaction and sequential surge oscillations in Tokyo Bay
-                  </a>
-                </h3>
-                <p class="publication-authors">
-                  <strong>Junbeom Jo</strong>, Yuji Araki, Toshitaka Baba, Sooyoul Kim, and Nobuhito Mori
-                </p>
-                <a class="publication-doi" href="https://doi.org/10.1016/j.oceaneng.2026.125439" target="_blank" rel="noreferrer">
-                  10.1016/j.oceaneng.2026.125439
-                </a>
-              </div>
-              <a class="publication-arrow" href="https://doi.org/10.1016/j.oceaneng.2026.125439" target="_blank" rel="noreferrer" aria-label="Open publication">
-                ↗
-              </a>
-            </article>
-
-            <article class="publication-item">
-              <div class="publication-year">2025</div>
-              <div class="publication-content">
-                <p class="publication-meta">Journal of Hydrology · Vol. 661 · 133698</p>
-                <h3>
-                  <a href="https://doi.org/10.1016/j.jhydrol.2025.133698" target="_blank" rel="noreferrer">
-                    Coastal and pluvial compound flooding of surge, wave, tide, rainfall-runoff, sewer flow, and
-                    seawall failure at coastal urban areas
-                  </a>
-                </h3>
-                <p class="publication-authors">
-                  <strong>Junbeom Jo</strong>, Sooyoul Kim, Jungsoo Kim, and Nobuhito Mori
-                </p>
-                <a class="publication-doi" href="https://doi.org/10.1016/j.jhydrol.2025.133698" target="_blank" rel="noreferrer">
-                  10.1016/j.jhydrol.2025.133698
-                </a>
-              </div>
-              <a class="publication-arrow" href="https://doi.org/10.1016/j.jhydrol.2025.133698" target="_blank" rel="noreferrer" aria-label="Open publication">
-                ↗
-              </a>
-            </article>
-
-            <article class="publication-item">
-              <div class="publication-year">2025</div>
-              <div class="publication-content">
-                <p class="publication-meta">Ocean Engineering · Vol. 341 · 122540</p>
-                <h3>
-                  <a href="https://doi.org/10.1016/j.oceaneng.2025.122540" target="_blank" rel="noreferrer">
-                    Impact of atmospheric forcing on storm surge prediction between numerical weather model and
-                    parametric typhoon model
-                  </a>
-                </h3>
-                <p class="publication-authors">
-                  <strong>Junbeom Jo</strong>, Sooyoul Kim, Masaya Toyoda, Yu-Lin Tsai, and Nobuhito Mori
-                </p>
-                <a class="publication-doi" href="https://doi.org/10.1016/j.oceaneng.2025.122540" target="_blank" rel="noreferrer">
-                  10.1016/j.oceaneng.2025.122540
-                </a>
-              </div>
-              <a class="publication-arrow" href="https://doi.org/10.1016/j.oceaneng.2025.122540" target="_blank" rel="noreferrer" aria-label="Open publication">
-                ↗
-              </a>
-            </article>
-
-            <article class="publication-item">
-              <div class="publication-year">2024</div>
-              <div class="publication-content">
-                <p class="publication-meta">Coastal Engineering · Vol. 189 · 104448</p>
-                <h3>
-                  <a href="https://doi.org/10.1016/j.coastaleng.2023.104448" target="_blank" rel="noreferrer">
-                    Combined storm surge and wave overtopping inundation based on fully coupled storm
-                    surge-wave-tide model
-                  </a>
-                </h3>
-                <p class="publication-authors">
-                  <strong>Junbeom Jo</strong>, Sooyoul Kim, Nobuhito Mori, and Hajime Mase
-                </p>
-                <a class="publication-doi" href="https://doi.org/10.1016/j.coastaleng.2023.104448" target="_blank" rel="noreferrer">
-                  10.1016/j.coastaleng.2023.104448
-                </a>
-              </div>
-              <a class="publication-arrow" href="https://doi.org/10.1016/j.coastaleng.2023.104448" target="_blank" rel="noreferrer" aria-label="Open publication">
-                ↗
-              </a>
-            </article>
-          </div>
-
+          <div class="publication-list" data-selected-papers></div>
         </div>
       </section>
 
@@ -496,7 +329,7 @@
                 discussed during the interview.
               </p>
             </div>
-            <a class="application-contact" href="mailto:jbjo@jbnu.ac.kr?subject=Prospective%20CReCS%20Lab%20Student">
+            <a class="application-contact" data-inquiry="application" href="mailto:jbjo@jbnu.ac.kr?subject=Prospective%20CReCS%20Lab%20Student">
               <span data-i18n="applicationCta">Send an inquiry</span>
               <span aria-hidden="true">↗</span>
             </a>

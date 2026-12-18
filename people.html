@@ -3,15 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <script src="script.js?v=15"></script>
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-11746WW62N"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-11746WW62N');
-    </script>
+    <script src="script.js?v=16"></script>
     <meta
       name="description"
       content="Meet the researchers of the Climate-Resilient Coastal Systems (CReCS) Lab at Jeonbuk National University."
@@ -27,14 +19,16 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+KR:wght@400;500;600;700&amp;display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20" />
-    <link rel="stylesheet" href="news.css?v=2" />
+    <link rel="stylesheet" href="styles.css?v=21" />
+    <link rel="stylesheet" href="news.css?v=3" />
+    <link rel="stylesheet" href="people.css?v=1" />
+    <script defer src="student-routes.js?v=1"></script>
   </head>
   <body data-page="people">
     <header class="site-header" data-header>
       <div class="header-inner">
         <a class="brand" href="index.html" aria-label="CReCS Lab home">
-          <img src="assets/crecs-logo.png" alt="CReCS Lab — Climate-Resilient Coastal Systems" />
+          <img src="assets/crecs-logo-560.webp" width="560" height="224" alt="CReCS Lab — Climate-Resilient Coastal Systems" />
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
@@ -91,7 +85,7 @@
             </a>
             <a href="#students">
               <span>02</span>
-              <strong data-i18n="peopleStudentsHeading">Students</strong>
+              <strong data-i18n="peopleStudentsHeading">Join the lab</strong>
             </a>
           </nav>
         </div>
@@ -106,13 +100,55 @@
             </div>
           </div>
 
-          <div class="pi-detail-layout">
-            <aside class="pi-detail-sidebar">
+          <article class="pi-detail-layout">
+            <div class="pi-introduction">
+              <div class="pi-identity">
+                <p class="pi-role" data-i18n="piRole">Assistant Professor</p>
+                <div class="pi-detail-name">
+                  <h3 data-i18n="piName">Junbeom Jo</h3>
+                  <span data-i18n="piNameSecondary">조준범</span>
+                </div>
+                <p class="pi-affiliation" data-i18n="piAffiliation">
+                  Jeonbuk National University · Department of Civil Engineering
+                </p>
+                <p class="pi-mobile-affiliation" data-i18n="piMobileAffiliation">Jeonbuk National University
+Department of Civil Engineering</p>
+              </div>
+              <div class="pi-overview">
+                <p class="pi-detail-summary" data-i18n="piDetailSummary">
+                  Junbeom Jo is an Assistant Professor in the Department of Civil Engineering at Jeonbuk National
+                  University. His research examines the physical processes and cascading impacts of coastal hazards,
+                  including typhoons, waves, storm surges, and compound flooding. By integrating numerical modeling,
+                  hydraulic experiments, and socioeconomic risk assessment, he aims to advance science-based strategies
+                  for climate adaptation and resilient coastal communities.
+                </p>
+                <p class="pi-mobile-summary" data-i18n="piMobileSummary">
+                  Junbeom Jo studies how storm surges and rainfall combine to flood coastal cities and how that
+                  flooding translates into economic losses.
+                </p>
+                <a class="detail-cta" data-inquiry="collaboration" href="mailto:jbjo@jbnu.ac.kr?subject=%5BCReCS%5D%20Collaboration%20on%20coastal%20flooding">
+                  <span data-i18n="piCollaboration">Discuss a collaboration</span>
+                  <span aria-hidden="true">↗</span>
+                </a>
+              </div>
+            </div>
+            <div class="pi-detail-sidebar">
               <figure class="pi-detail-portrait">
-                <img src="assets/junbeom-jo.jpg" alt="Portrait of Junbeom Jo" />
+                <img src="assets/junbeom-jo.jpg" alt="Portrait of Junbeom Jo" width="1000" height="1000" />
               </figure>
-              <div class="pi-contact-card">
+              <aside class="pi-contact-card">
                 <p data-i18n="profileContact">Contact &amp; profiles</p>
+                <div class="profile-links profile-links-stacked">
+                  <a href="https://scholar.google.com/citations?user=TWpAiN8AAAAJ" target="_blank" rel="noreferrer">
+                    Google Scholar <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://orcid.org/0000-0003-4687-1146" target="_blank" rel="noreferrer">
+                    ORCID <span aria-hidden="true">↗</span>
+                  </a>
+                  <a href="https://www.researchgate.net/profile/Junbeom-Jo-3" target="_blank" rel="noreferrer">
+                    ResearchGate <span aria-hidden="true">↗</span>
+                  </a>
+                </div>
                 <dl>
                   <div>
                     <dt data-i18n="profileEmail">Email</dt>
@@ -127,37 +163,10 @@
                     <dd data-i18n="piOffice">Room 143, Engineering Building 1 (temporary office)</dd>
                   </div>
                 </dl>
-                <div class="profile-links profile-links-stacked">
-                  <a href="https://scholar.google.com/citations?user=TWpAiN8AAAAJ" target="_blank" rel="noreferrer">
-                    Google Scholar <span aria-hidden="true">↗</span>
-                  </a>
-                  <a href="https://orcid.org/0000-0003-4687-1146" target="_blank" rel="noreferrer">
-                    ORCID <span aria-hidden="true">↗</span>
-                  </a>
-                  <a href="https://www.researchgate.net/profile/Junbeom-Jo-3" target="_blank" rel="noreferrer">
-                    ResearchGate <span aria-hidden="true">↗</span>
-                  </a>
-                </div>
-              </div>
-            </aside>
+              </aside>
+            </div>
 
-            <article class="pi-detail-content">
-              <p class="pi-role" data-i18n="piRole">Assistant Professor</p>
-              <div class="pi-detail-name">
-                <h3 data-i18n="piName">Junbeom Jo</h3>
-                <span data-i18n="piNameSecondary">조준범</span>
-              </div>
-              <p class="pi-affiliation" data-i18n="piAffiliation">
-                Jeonbuk National University · Department of Civil Engineering
-              </p>
-              <p class="pi-detail-summary" data-i18n="piDetailSummary">
-                Junbeom Jo is an Assistant Professor in the Department of Civil Engineering at Jeonbuk National
-                University. His research examines the physical processes and cascading impacts of coastal hazards,
-                including typhoons, waves, storm surges, and compound flooding. By integrating numerical modeling,
-                hydraulic experiments, and socioeconomic risk assessment, he aims to advance science-based strategies
-                for climate adaptation and resilient coastal communities.
-              </p>
-
+            <div class="pi-detail-content">
               <div class="profile-records">
                 <section class="profile-record-group" aria-labelledby="education-title">
                   <div class="content-heading content-heading-compact">
@@ -293,8 +302,8 @@ Aug 2026</time>
                   </li>
                 </ol>
               </section>
-            </article>
-          </div>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -303,7 +312,7 @@ Aug 2026</time>
           <div class="detail-section-heading">
             <span>02</span>
             <div>
-              <p class="section-kicker" data-i18n="peopleStudentsHeading">Students</p>
+              <p class="section-kicker" data-i18n="peopleStudentsHeading">Join the lab</p>
               <h2 data-i18n="studentsDetailTitle">Growing together at CReCS</h2>
             </div>
           </div>
